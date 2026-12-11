@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+html{font-size:var(--fs);scroll-padding-top:env(safe-area-inset-top,0)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/var(--lh) var(--font-body);background-image:linear-gradient(var(--grid-color) 1px,transparent 1px),linear-gradient(90deg,var(--grid-color) 1px,transparent 1px);background-size:var(--grid) var(--grid);background-attachment:fixed}
+main{max-width:var(--maxw);margin:0 auto;padding:28px 16px 60px}
+h1{font:700 clamp(1.8rem,5vw,2.6rem)/1.1 var(--font-head);margin:0;letter-spacing:-.02em}h1 span{color:var(--hot)}
+h2{margin:0 0 12px;font-size:1.15rem;text-transform:uppercase;letter-spacing:.08em;color:var(--acc)}
+.sub{color:var(--mut);margin:6px 0 24px;max-width:600px}
+.card{background:var(--card);border:var(--bw) solid var(--ink);border-radius:var(--radius);padding:18px;margin-bottom:20px;box-shadow:var(--shadow-lg)}
+button,a.btn{display:inline-block;font:700 .95rem var(--font-head);padding:10px 16px;border:var(--bw) solid var(--ink);border-radius:var(--radius-btn);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none}
+button.go,a.btn.go{background:var(--hot);color:var(--on-hot);box-shadow:var(--shadow-sm)}
+button:active,a.btn:active{transform:translate(2px,2px);box-shadow:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.grid .card{margin:0}
+.grid p{margin:0 0 10px;color:var(--mut)}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:14px}
+nav{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:var(--bw) solid var(--ink)}
+.nb{max-width:var(--maxw);margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.brand{font:700 1.3rem var(--font-head);color:var(--ink);text-decoration:none}.brand span{color:var(--hot)}
+#menu{display:none;padding:6px 12px}
+.links{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.links a{display:block;padding:8px 14px;color:var(--ink);text-decoration:none;font-weight:700;border-radius:var(--radius-btn);border:var(--bw) solid transparent}
+.links a:hover{border-color:var(--ink)}.links a.on{background:var(--acc);color:var(--on-acc)}
+@media (max-width:640px){#menu{display:block}.links{display:none;width:100%;flex-direction:column}.links.open{display:flex}}

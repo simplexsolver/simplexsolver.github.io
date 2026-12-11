@@ -1,0 +1,39 @@
+
+:root{
+  /* Fonts */
+  --font-head:Georgia,serif;
+  --font-body:Georgia,"Times New Roman",serif;
+  --font-mono:ui-monospace,Menlo,Consolas,monospace;
+  --fs:16px;          
+  --lh:1.5;             
+
+  /* Light mode */
+  --bg:#eef3fa;        
+  --card:#fbfdff;       
+  --ink:#1b2a3d;        
+  --mut:#5c6b80;        
+  --line:#d3deec;       
+  --acc:#1e3a8a;         
+  --hot:#2f6fed;        
+  --hl:#cfe0ff;         
+  --ok:#1f7a45;        
+  --bad:#b3261e;        
+  --on-acc:#ffffff;     
+  --on-hot:#ffffff;    
+ 
+
+  --radius:4px;          
+  --radius-btn:4px;      
+  --bw:2px;              
+  --shadow-lg:5px 5px 0 var(--ink); 
+  --shadow-sm:3px 3px 0 var(--ink); 
+  --grid:28px;           
+  --grid-color:var(--line); 
+  --maxw:860px;         
+}
+
+/* Dark mode */
+:root[data-theme=dark]{
+  --bg:#0f1724;--card:#172233;--ink:#e6edf7;--mut:#97a6bd;--line:#26354b;
+  --acc:#7aa7ff;--hot:#5b8def;--hl:#22385c;--ok:#6fd49a;--bad:#ff8f86;
+  --on-acc:#0f1724;--on-hot:#0b1220;color-scheme:dark}
