@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Settings · Simplex Solver</title>
+<script src="../shared/settings.js"></script><link rel="stylesheet" href="../shared/theme.css"><link rel="stylesheet" href="../shared/base.css"><link rel="stylesheet" href="style.css"></head>
+<body data-page="settings"><main>
+<h1>Site <span>Settings</span></h1>
+<p class="sub">Choose how this site looks. Changes apply to every page right away and are remembered on this device.</p>
+<section class="card"><h2>Live preview</h2>
+<p>This is how text, buttons and tables will look. The pivot cell is the highlighted one.</p>
+<div class="pv"><table><tr><th>Basic</th><th>x</th><th>y</th><th>RHS</th></tr><tr><td class="b">s1</td><td class="col">2</td><td>3</td><td>24</td></tr><tr><td class="b">s2</td><td class="piv">6</td><td>3</td><td>48</td></tr></table></div>
+<button type="button" class="go">Primary button</button> <button type="button">Normal button</button></section>
+<div id="app"></div>
+<section class="card"><h2>Tools</h2>
+<div class="tools"><button data-act="reset">Reset to defaults</button><button data-act="copy">Copy settings code</button></div>
+<label for="code">Settings code: copy it to share your theme, or paste someone else’s here</label>
+<textarea id="code" spellcheck="false" placeholder="Paste a settings code here"></textarea>
+<button class="go" data-act="paste" style="margin-top:10px">Apply pasted code</button>
+<div class="msg" id="msg" role="status"></div></section>
+</main><script src="../shared/nav.js"></script><script src="script.js" defer></script></body></html>

@@ -1,0 +1,1 @@
+.bar{margin-bottom:22px}#mods{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.tag{display:inline-block;font:700 .75rem var(--font-mono);padding:2px 8px;border:1.5px solid var(--ink);border-radius:var(--radius);background:var(--hl);color:var(--ink);margin-bottom:8px}.meta{font-size:.85rem;color:var(--mut)}
